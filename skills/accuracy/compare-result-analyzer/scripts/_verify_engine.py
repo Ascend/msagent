@@ -6,7 +6,7 @@ from typing import List, Optional, Tuple, Set
 from _verify_core import (OpGroup, TensorInfo, ConstructQuality, get_operator_fn,
                           _DTYPE_TOLERANCE, construct_tensor_pair,
                           _effective_tolerance, CONSTRUCT_STRATEGY,
-                          CONSTRUCT_L2NORM_RTOL, CONSTRUCT_CLAMP_RATIO)
+                          CONSTRUCT_L2NORM_RTOL, CONSTRUCT_CLAMP_RATIO, _CONSTRUCT_SEED)
 
 
 def _merge_construct_quality(qualities: List[ConstructQuality]) -> ConstructQuality:
