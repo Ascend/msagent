@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Recommend first-run msmodeling optix search ranges.
 
 Input is a JSON context. The script deliberately returns `need_more_info`
